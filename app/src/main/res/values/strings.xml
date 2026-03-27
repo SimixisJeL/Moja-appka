@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Moje Ciele</string>
+    <string name="widget_name">Moje Ciele</string>
+    <string name="widget_description">Prehľad cieľov a odpočet</string>
+</resources>
